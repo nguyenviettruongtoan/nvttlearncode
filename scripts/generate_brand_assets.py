@@ -243,7 +243,7 @@ def build_footer(mode: str) -> str:
   <rect x="0.75" y="0.75" width="1198.5" height="80.5" rx="14" fill="url(#fbg-{mode})" stroke="{t['card_border']}" stroke-width="1.3"/>
   <rect x="24" y="76" width="1152" height="3" rx="1.5" fill="url(#fbar-{mode})"/>
   <text x="600" y="36" text-anchor="middle" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5" font-weight="700" fill="{t['title']}">Building Rigorous, Reproducible &amp; High-Performance Data Science Systems</text>
-  <text x="600" y="59" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="{t['muted']}">nvtt12092005@gmail.com  ·  (+84) 356 082 189  ·  Ho Chi Minh City, Vietnam  ·  github.com/nvttlearncode</text>
+  <text x="600" y="59" text-anchor="middle" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="{t['muted']}">nvtt12092005@gmail.com  ·  (+84) 356 082 189  ·  github.com/nvttlearncode  ·  kaggle.com/nvttlearncode</text>
 </svg>
 """
 

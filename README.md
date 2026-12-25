@@ -10,6 +10,9 @@
   <a href="mailto:nvtt12092005@gmail.com">
     <img src="https://img.shields.io/badge/Email-nvtt12092005%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
+  <a href="https://www.kaggle.com/nvttlearncode">
+    <img src="https://img.shields.io/badge/Kaggle-nvttlearncode-0F172A?style=for-the-badge&logo=kaggle&logoColor=20BEFF" alt="Kaggle" />
+  </a>
   <a href="tel:+84356082189">
     <img src="https://img.shields.io/badge/Phone_%2F_Zalo-%2B84_356_082_189-0F172A?style=for-the-badge&logo=whatsapp&logoColor=2DD4BF" alt="Phone" />
   </a>
@@ -112,6 +115,7 @@ My work sits at the intersection of **Quantitative Machine Learning**, **Statist
 - **Email:** [nvtt12092005@gmail.com](mailto:nvtt12092005@gmail.com)
 - **Phone / Zalo:** `(+84) 356 082 189`
 - **GitHub:** [github.com/nvttlearncode](https://github.com/nvttlearncode)
+- **Kaggle:** [kaggle.com/nvttlearncode](https://www.kaggle.com/nvttlearncode)
 - **Location:** Ho Chi Minh City, Vietnam *(Open to On-site, Hybrid, and Remote opportunities)*
 
 <div align="center">
