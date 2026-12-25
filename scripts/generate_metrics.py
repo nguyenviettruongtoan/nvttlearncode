@@ -169,7 +169,7 @@ def render_metrics_svg(data: dict, mode: str) -> str:
 
     stats = [
         ("Public Repositories", str(data["public_repos"]), t["accent"]),
-        ("Flagship Research Repos", "8+", t["accent2"]),
+        ("Flagship Research Repos", "11+", t["accent2"]),
         ("Languages &amp; Toolchains", str(data["languages_used"]), t["accent3"]),
         ("Technical Topics Indexed", str(data["distinct_topics"]), t["accent"]),
     ]

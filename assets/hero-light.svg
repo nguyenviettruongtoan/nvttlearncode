@@ -62,7 +62,7 @@
         <text x="109" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="#0D9488">Vector OLAP</text>
 
         <rect x="194" y="0" width="88" height="62" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-        <text x="206" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">36+</text>
+        <text x="206" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">39+</text>
         <text x="206" y="42" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="#475569">Public Repos</text>
         <text x="206" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="#4F46E5">CI Verified</text>
       </g>

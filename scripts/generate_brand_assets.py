@@ -119,7 +119,7 @@ def build_hero(mode: str) -> str:
         <text x="109" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="{t['accent2']}">Vector OLAP</text>
 
         <rect x="194" y="0" width="88" height="62" rx="8" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
-        <text x="206" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="{t['title']}">36+</text>
+        <text x="206" y="25" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="{t['title']}">39+</text>
         <text x="206" y="42" font-family="'Segoe UI', Arial, sans-serif" font-size="10" fill="{t['muted']}">Public Repos</text>
         <text x="206" y="54" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" fill="{t['accent3']}">CI Verified</text>
       </g>
